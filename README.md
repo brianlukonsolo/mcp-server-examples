@@ -1,9 +1,13 @@
 # MCP server and client examples
 
+🌐 **[Explore the project page →](https://brianlukonsolo.github.io/mcp-server-examples/)**
+
 Nine examples, from two simple tools to transactional applications. **Docker
 Compose is the default way to run them; no host Python installation is needed.**
 Every server exposes remote Streamable HTTP at `/mcp` and a liveness probe at
 `/health`.
+
+The [GitHub Pages site](https://brianlukonsolo.github.io/mcp-server-examples/) presents the learning path and a browser-only request/response explorer. It does not connect to an MCP server; use the Docker instructions below to run the real examples. Pages publishes `docs/` from `main` without a build step.
 
 ## Start with Docker
 
