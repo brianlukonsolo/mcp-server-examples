@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/site/logo.svg" width="96" alt="MCP server examples project logo"></p>
+
 # MCP server and client examples
 
 🌐 **[Explore the project page →](https://brianlukonsolo.github.io/mcp-server-examples/)**
@@ -8,6 +10,33 @@ Every server exposes remote Streamable HTTP at `/mcp` and a liveness probe at
 `/health`.
 
 The [GitHub Pages site](https://brianlukonsolo.github.io/mcp-server-examples/) presents the learning path and a browser-only request/response explorer. It does not connect to an MCP server; use the Docker instructions below to run the real examples. Pages publishes `docs/` from `main` without a build step.
+
+<!-- project-demo:start -->
+## 🎬 30-second recorded demo
+
+
+<!-- source-stats:start -->
+📏 **1,738 source lines of code** · **Languages:** Python, YAML, Dockerfile.
+
+<details>
+<summary>Exact source lines by language</summary>
+
+| Language | Source lines |
+| --- | ---: |
+| Python | 1,600 |
+| YAML | 128 |
+| Dockerfile | 10 |
+| **Total** | **1,738** |
+
+</details>
+
+<sub>First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data Counted 18 Dec 2026.</sub>
+<!-- source-stats:end -->
+
+<p align="center"><img src="docs/site/demo.gif" width="840" alt="MCP server examples — 30-second recorded demonstration"></p>
+
+30-second browser MCP request preview. Arithmetic runs in JavaScript and the other examples use labelled fixtures; no MCP server or Python backend is executed.
+<!-- project-demo:end -->
 
 ## Start with Docker
 

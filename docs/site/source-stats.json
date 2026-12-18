@@ -1,0 +1,20 @@
+{
+  "displayname": "MCP server examples",
+  "total_code_lines": 1738,
+  "languages": [
+    {
+      "language": "Python",
+      "lines": 1600
+    },
+    {
+      "language": "YAML",
+      "lines": 128
+    },
+    {
+      "language": "Dockerfile",
+      "lines": 10
+    }
+  ],
+  "as_of": "2026-12-18",
+  "method_label": "First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data"
+}
